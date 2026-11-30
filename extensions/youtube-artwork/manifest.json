@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "UVAO · обложки YouTube",
+  "version": "0.4",
+  "version_name": "0.4 бета",
+  "description": "Передаёт миниатюру текущего ролика в медиасессию браузера.",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://music.youtube.com/*"],
+    "js": ["artwork.js"],
+    "world": "MAIN",
+    "run_at": "document_idle"
+  }]
+}
